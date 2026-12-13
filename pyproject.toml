@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "timetable-solver"
+version = "1.0.0"
+description = "Builds clash-free university timetables from course sections, with constraints, ranking, .ics and printable HTML"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Mir Mueez Akhtar" }]
+keywords = ["timetable", "schedule", "university", "backtracking", "ics", "students"]
+
+[project.urls]
+Homepage = "https://github.com/mirmueezakhtar/timetable-solver"
+
+[project.scripts]
+timetable-solver = "timetable_solver.cli:run"
+
+[tool.setuptools.packages.find]
+where = ["src"]
