@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Timetable Solver - clash-free university timetables</title>
+  <meta name="description" content="Paste your university's course sections and get every clash-free timetable, ranked by days on campus and free periods. Export to calendar.">
+  <meta name="theme-color" content="#3b2f63">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top no-print"><div class="wrap"><strong>Timetable Solver</strong><span>clash-free timetables from your course sections</span></div></header>
+  <main class="wrap">
+    <section class="card no-print">
+      <h2>1. Sections</h2>
+      <p class="hint">One row per class meeting: <code>course, section, title, credits, instructor, day, start, end, room, type</code>. Days can be <code>Mon/Wed</code>. Copy it from your university's timetable sheet.</p>
+      <textarea id="csv" rows="8" spellcheck="false"></textarea>
+      <div class="row">
+        <button type="button" id="load-sample" class="ghost">Load sample (BSCS 5th semester)</button>
+        <label class="ghost file">Open CSV<input type="file" id="file" accept=".csv,text/csv" hidden></label>
+        <span id="parse-msg" class="msg"></span>
+      </div>
+    </section>
+
+    <section class="card no-print">
+      <h2>2. Courses to take</h2>
+      <div id="courses" class="checks"></div>
+    </section>
+
+    <section class="card no-print">
+      <h2>3. What you want</h2>
+      <div class="grid">
+        <label>No class before <input type="time" id="earliest"></label>
+        <label>No class after <input type="time" id="latest"></label>
+        <label>Longest free period (min) <input type="number" id="maxgap" min="0" step="15" placeholder="any"></label>
+        <label>Most classes per day <input type="number" id="maxday" min="1" placeholder="any"></label>
+      </div>
+      <div class="days"><span>Days off:</span><span id="freedays" class="checks inline"></span></div>
+      <button type="button" id="solve" class="primary">Find timetables</button>
+    </section>
+
+    <section id="results" aria-live="polite"></section>
+  </main>
+  <footer class="wrap foot no-print">Runs in your browser, nothing is uploaded. Same solver as the <a href="https://github.com/mirmueezakhtar/timetable-solver">Python CLI</a>.</footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

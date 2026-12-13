@@ -1,0 +1,23 @@
+course,section,title,credits,instructor,day,start,end,room,type
+CS-301,A,Database Systems,3,Dr. Ayesha Malik,Mon/Wed,08:00,09:30,CR-12,lecture
+CS-301,B,Database Systems,3,Mr. Hamza Qureshi,Tue/Thu,11:00,12:30,CR-14,lecture
+CS-301,C,Database Systems,3,Dr. Ayesha Malik,Mon/Wed,14:00,15:30,CR-12,lecture
+CS-301L,A,Database Systems Lab,1,Ms. Sana Iqbal,Thu,14:00,17:00,Lab-3,lab
+CS-301L,B,Database Systems Lab,1,Ms. Sana Iqbal,Fri,08:30,11:30,Lab-3,lab
+CS-303,A,Operating Systems,3,Dr. Imran Shah,Mon/Wed,09:30,11:00,CR-08,lecture
+CS-303,B,Operating Systems,3,Dr. Imran Shah,Tue/Thu,08:00,09:30,CR-08,lecture
+CS-303,C,Operating Systems,3,Ms. Nida Farooq,Tue/Thu,14:00,15:30,CR-10,lecture
+CS-305,A,Computer Networks,3,Mr. Bilal Ahmed,Mon/Wed,11:00,12:30,CR-21,lecture
+CS-305,B,Computer Networks,3,Mr. Bilal Ahmed,Tue/Thu,09:30,11:00,CR-21,lecture
+CS-305L,A,Computer Networks Lab,1,Mr. Usman Raza,Tue,14:00,17:00,Lab-1,lab
+CS-305L,B,Computer Networks Lab,1,Mr. Usman Raza,Wed,14:00,17:00,Lab-1,lab
+CS-305L,C,Computer Networks Lab,1,Mr. Usman Raza,Fri,14:00,17:00,Lab-1,lab
+SE-301,A,Software Engineering,3,Dr. Rabia Khan,Mon/Wed,12:30,14:00,CR-05,lecture
+SE-301,B,Software Engineering,3,Mr. Faisal Javed,Tue/Thu,12:30,14:00,CR-05,lecture
+MA-301,A,Numerical Computing,3,Dr. Kamran Ali,Mon/Wed,08:00,09:30,CR-30,lecture
+MA-301,B,Numerical Computing,3,Dr. Kamran Ali,Tue/Thu,15:30,17:00,CR-30,lecture
+MA-301,C,Numerical Computing,3,Ms. Hira Saleem,Fri,09:00,12:00,CR-31,lecture
+HU-301,A,Technical and Business Writing,3,Ms. Mariam Tariq,Mon,15:30,17:00,CR-02,lecture
+HU-301,A,Technical and Business Writing,3,Ms. Mariam Tariq,Thu,11:00,12:30,CR-02,lecture
+HU-301,B,Technical and Business Writing,3,Ms. Mariam Tariq,Tue/Thu,08:00,09:30,CR-02,lecture
+HU-301,C,Technical and Business Writing,3,Mr. Adeel Zafar,Fri,14:00,17:00,CR-04,lecture
