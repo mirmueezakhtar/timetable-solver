@@ -1,0 +1,942 @@
+{
+  "total": 9,
+  "truncated": false,
+  "explored": 143,
+  "excluded": {
+    "CS-301L": {
+      "B": "meets on Fri"
+    },
+    "CS-305L": {
+      "C": "meets on Fri"
+    },
+    "HU-301": {
+      "C": "meets on Fri"
+    },
+    "MA-301": {
+      "C": "meets on Fri"
+    }
+  },
+  "no_section_left": [],
+  "timetables": [
+    {
+      "rank": 1,
+      "score": 630.0,
+      "stats": {
+        "days": 4,
+        "gap_minutes": 0,
+        "longest_gap": 0,
+        "earliest": 480,
+        "latest": 1020,
+        "classes": 14
+      },
+      "sections": [
+        {
+          "course": "CS-301",
+          "section": "B",
+          "title": "Database Systems",
+          "instructor": "Mr. Hamza Qureshi",
+          "credits": 3.0,
+          "meetings": [
+            {
+              "day": "Tue",
+              "start": "11:00",
+              "end": "12:30",
+              "room": "CR-14",
+              "type": "lecture"
+            },
+            {
+              "day": "Thu",
+              "start": "11:00",
+              "end": "12:30",
+              "room": "CR-14",
+              "type": "lecture"
+            }
+          ]
+        },
+        {
+          "course": "CS-301L",
+          "section": "A",
+          "title": "Database Systems Lab",
+          "instructor": "Ms. Sana Iqbal",
+          "credits": 1.0,
+          "meetings": [
+            {
+              "day": "Thu",
+              "start": "14:00",
+              "end": "17:00",
+              "room": "Lab-3",
+              "type": "lab"
+            }
+          ]
+        },
+        {
+          "course": "CS-303",
+          "section": "A",
+          "title": "Operating Systems",
+          "instructor": "Dr. Imran Shah",
+          "credits": 3.0,
+          "meetings": [
+            {
+              "day": "Mon",
+              "start": "09:30",
+              "end": "11:00",
+              "room": "CR-08",
+              "type": "lecture"
+            },
+            {
+              "day": "Wed",
+              "start": "09:30",
+              "end": "11:00",
+              "room": "CR-08",
+              "type": "lecture"
+            }
+          ]
+        },
+        {
+          "course": "CS-305",
+          "section": "B",
+          "title": "Computer Networks",
+          "instructor": "Mr. Bilal Ahmed",
+          "credits": 3.0,
+          "meetings": [
+            {
+              "day": "Tue",
+              "start": "09:30",
+              "end": "11:00",
+              "room": "CR-21",
+              "type": "lecture"
+            },
+            {
+              "day": "Thu",
+              "start": "09:30",
+              "end": "11:00",
+              "room": "CR-21",
+              "type": "lecture"
+            }
+          ]
+        },
+        {
+          "course": "CS-305L",
+          "section": "A",
+          "title": "Computer Networks Lab",
+          "instructor": "Mr. Usman Raza",
+          "credits": 1.0,
+          "meetings": [
+            {
+              "day": "Tue",
+              "start": "14:00",
+              "end": "17:00",
+              "room": "Lab-1",
+              "type": "lab"
+            }
+          ]
+        },
+        {
+          "course": "HU-301",
+          "section": "B",
+          "title": "Technical and Business Writing",
+          "instructor": "Ms. Mariam Tariq",
+          "credits": 3.0,
+          "meetings": [
+            {
+              "day": "Tue",
+              "start": "08:00",
+              "end": "09:30",
+              "room": "CR-02",
+              "type": "lecture"
+            },
+            {
+              "day": "Thu",
+              "start": "08:00",
+              "end": "09:30",
+              "room": "CR-02",
+              "type": "lecture"
+            }
+          ]
+        },
+        {
+          "course": "MA-301",
+          "section": "A",
+          "title": "Numerical Computing",
+          "instructor": "Dr. Kamran Ali",
+          "credits": 3.0,
+          "meetings": [
+            {
+              "day": "Mon",
+              "start": "08:00",
+              "end": "09:30",
+              "room": "CR-30",
+              "type": "lecture"
+            },
+            {
+              "day": "Wed",
+              "start": "08:00",
+              "end": "09:30",
+              "room": "CR-30",
+              "type": "lecture"
+            }
+          ]
+        },
+        {
+          "course": "SE-301",
+          "section": "B",
+          "title": "Software Engineering",
+          "instructor": "Mr. Faisal Javed",
+          "credits": 3.0,
+          "meetings": [
+            {
+              "day": "Tue",
+              "start": "12:30",
+              "end": "14:00",
+              "room": "CR-05",
+              "type": "lecture"
+            },
+            {
+              "day": "Thu",
+              "start": "12:30",
+              "end": "14:00",
+              "room": "CR-05",
+              "type": "lecture"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "score": 675.0,
+      "stats": {
+        "days": 4,
+        "gap_minutes": 90,
+        "longest_gap": 90,
+        "earliest": 480,
+        "latest": 1020,
+        "classes": 14
+      },
+      "sections": [
+        {
+          "course": "CS-301",
+          "section": "C",
+          "title": "Database Systems",
+          "instructor": "Dr. Ayesha Malik",
+          "credits": 3.0,
+          "meetings": [
+            {
+              "day": "Mon",
+              "start": "14:00",
+              "end": "15:30",
+              "room": "CR-12",
+              "type": "lecture"
+            },
+            {
+              "day": "Wed",
+              "start": "14:00",
+              "end": "15:30",
+              "room": "CR-12",
+              "type": "lecture"
+            }
+          ]
+        },
+        {
+          "course": "CS-301L",
+          "section": "A",
+          "title": "Database Systems Lab",
+          "instructor": "Ms. Sana Iqbal",
+          "credits": 1.0,
+          "meetings": [
+            {
+              "day": "Thu",
+              "start": "14:00",
+              "end": "17:00",
+              "room": "Lab-3",
+              "type": "lab"
+            }
+          ]
+        },
+        {
+          "course": "CS-303",
+          "section": "A",
+          "title": "Operating Systems",
+          "instructor": "Dr. Imran Shah",
+          "credits": 3.0,
+          "meetings": [
+            {
+              "day": "Mon",
+              "start": "09:30",
+              "end": "11:00",
+              "room": "CR-08",
+              "type": "lecture"
+            },
+            {
+              "day": "Wed",
+              "start": "09:30",
+              "end": "11:00",
+              "room": "CR-08",
+              "type": "lecture"
+            }
+          ]
+        },
+        {
+          "course": "CS-305",
+          "section": "A",
+          "title": "Computer Networks",
+          "instructor": "Mr. Bilal Ahmed",
+          "credits": 3.0,
+          "meetings": [
+            {
+              "day": "Mon",
+              "start": "11:00",
+              "end": "12:30",
+              "room": "CR-21",
+              "type": "lecture"
+            },
+            {
+              "day": "Wed",
+              "start": "11:00",
+              "end": "12:30",
+              "room": "CR-21",
+              "type": "lecture"
+            }
+          ]
+        },
+        {
+          "course": "CS-305L",
+          "section": "A",
+          "title": "Computer Networks Lab",
+          "instructor": "Mr. Usman Raza",
+          "credits": 1.0,
+          "meetings": [
+            {
+              "day": "Tue",
+              "start": "14:00",
+              "end": "17:00",
+              "room": "Lab-1",
+              "type": "lab"
+            }
+          ]
+        },
+        {
+          "course": "HU-301",
+          "section": "A",
+          "title": "Technical and Business Writing",
+          "instructor": "Ms. Mariam Tariq",
+          "credits": 3.0,
+          "meetings": [
+            {
+              "day": "Mon",
+              "start": "15:30",
+              "end": "17:00",
+              "room": "CR-02",
+              "type": "lecture"
+            },
+            {
+              "day": "Thu",
+              "start": "11:00",
+              "end": "12:30",
+              "room": "CR-02",
+              "type": "lecture"
+            }
+          ]
+        },
+        {
+          "course": "MA-301",
+          "section": "A",
+          "title": "Numerical Computing",
+          "instructor": "Dr. Kamran Ali",
+          "credits": 3.0,
+          "meetings": [
+            {
+              "day": "Mon",
+              "start": "08:00",
+              "end": "09:30",
+              "room": "CR-30",
+              "type": "lecture"
+            },
+            {
+              "day": "Wed",
+              "start": "08:00",
+              "end": "09:30",
+              "room": "CR-30",
+              "type": "lecture"
+            }
+          ]
+        },
+        {
+          "course": "SE-301",
+          "section": "A",
+          "title": "Software Engineering",
+          "instructor": "Dr. Rabia Khan",
+          "credits": 3.0,
+          "meetings": [
+            {
+              "day": "Mon",
+              "start": "12:30",
+              "end": "14:00",
+              "room": "CR-05",
+              "type": "lecture"
+            },
+            {
+              "day": "Wed",
+              "start": "12:30",
+              "end": "14:00",
+              "room": "CR-05",
+              "type": "lecture"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "score": 765.0,
+      "stats": {
+        "days": 4,
+        "gap_minutes": 180,
+        "longest_gap": 90,
+        "earliest": 480,
+        "latest": 1020,
+        "classes": 14
+      },
+      "sections": [
+        {
+          "course": "CS-301",
+          "section": "C",
+          "title": "Database Systems",
+          "instructor": "Dr. Ayesha Malik",
+          "credits": 3.0,
+          "meetings": [
+            {
+              "day": "Mon",
+              "start": "14:00",
+              "end": "15:30",
+              "room": "CR-12",
+              "type": "lecture"
+            },
+            {
+              "day": "Wed",
+              "start": "14:00",
+              "end": "15:30",
+              "room": "CR-12",
+              "type": "lecture"
+            }
+          ]
+        },
+        {
+          "course": "CS-301L",
+          "section": "A",
+          "title": "Database Systems Lab",
+          "instructor": "Ms. Sana Iqbal",
+          "credits": 1.0,
+          "meetings": [
+            {
+              "day": "Thu",
+              "start": "14:00",
+              "end": "17:00",
+              "room": "Lab-3",
+              "type": "lab"
+            }
+          ]
+        },
+        {
+          "course": "CS-303",
+          "section": "A",
+          "title": "Operating Systems",
+          "instructor": "Dr. Imran Shah",
+          "credits": 3.0,
+          "meetings": [
+            {
+              "day": "Mon",
+              "start": "09:30",
+              "end": "11:00",
+              "room": "CR-08",
+              "type": "lecture"
+            },
+            {
+              "day": "Wed",
+              "start": "09:30",
+              "end": "11:00",
+              "room": "CR-08",
+              "type": "lecture"
+            }
+          ]
+        },
+        {
+          "course": "CS-305",
+          "section": "A",
+          "title": "Computer Networks",
+          "instructor": "Mr. Bilal Ahmed",
+          "credits": 3.0,
+          "meetings": [
+            {
+              "day": "Mon",
+              "start": "11:00",
+              "end": "12:30",
+              "room": "CR-21",
+              "type": "lecture"
+            },
+            {
+              "day": "Wed",
+              "start": "11:00",
+              "end": "12:30",
+              "room": "CR-21",
+              "type": "lecture"
+            }
+          ]
+        },
+        {
+          "course": "CS-305L",
+          "section": "A",
+          "title": "Computer Networks Lab",
+          "instructor": "Mr. Usman Raza",
+          "credits": 1.0,
+          "meetings": [
+            {
+              "day": "Tue",
+              "start": "14:00",
+              "end": "17:00",
+              "room": "Lab-1",
+              "type": "lab"
+            }
+          ]
+        },
+        {
+          "course": "HU-301",
+          "section": "A",
+          "title": "Technical and Business Writing",
+          "instructor": "Ms. Mariam Tariq",
+          "credits": 3.0,
+          "meetings": [
+            {
+              "day": "Mon",
+              "start": "15:30",
+              "end": "17:00",
+              "room": "CR-02",
+              "type": "lecture"
+            },
+            {
+              "day": "Thu",
+              "start": "11:00",
+              "end": "12:30",
+              "room": "CR-02",
+              "type": "lecture"
+            }
+          ]
+        },
+        {
+          "course": "MA-301",
+          "section": "A",
+          "title": "Numerical Computing",
+          "instructor": "Dr. Kamran Ali",
+          "credits": 3.0,
+          "meetings": [
+            {
+              "day": "Mon",
+              "start": "08:00",
+              "end": "09:30",
+              "room": "CR-30",
+              "type": "lecture"
+            },
+            {
+              "day": "Wed",
+              "start": "08:00",
+              "end": "09:30",
+              "room": "CR-30",
+              "type": "lecture"
+            }
+          ]
+        },
+        {
+          "course": "SE-301",
+          "section": "B",
+          "title": "Software Engineering",
+          "instructor": "Mr. Faisal Javed",
+          "credits": 3.0,
+          "meetings": [
+            {
+              "day": "Tue",
+              "start": "12:30",
+              "end": "14:00",
+              "room": "CR-05",
+              "type": "lecture"
+            },
+            {
+              "day": "Thu",
+              "start": "12:30",
+              "end": "14:00",
+              "room": "CR-05",
+              "type": "lecture"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "score": 810.0,
+      "stats": {
+        "days": 4,
+        "gap_minutes": 180,
+        "longest_gap": 90,
+        "earliest": 480,
+        "latest": 1020,
+        "classes": 14
+      },
+      "sections": [
+        {
+          "course": "CS-301",
+          "section": "B",
+          "title": "Database Systems",
+          "instructor": "Mr. Hamza Qureshi",
+          "credits": 3.0,
+          "meetings": [
+            {
+              "day": "Tue",
+              "start": "11:00",
+              "end": "12:30",
+              "room": "CR-14",
+              "type": "lecture"
+            },
+            {
+              "day": "Thu",
+              "start": "11:00",
+              "end": "12:30",
+              "room": "CR-14",
+              "type": "lecture"
+            }
+          ]
+        },
+        {
+          "course": "CS-301L",
+          "section": "A",
+          "title": "Database Systems Lab",
+          "instructor": "Ms. Sana Iqbal",
+          "credits": 1.0,
+          "meetings": [
+            {
+              "day": "Thu",
+              "start": "14:00",
+              "end": "17:00",
+              "room": "Lab-3",
+              "type": "lab"
+            }
+          ]
+        },
+        {
+          "course": "CS-303",
+          "section": "A",
+          "title": "Operating Systems",
+          "instructor": "Dr. Imran Shah",
+          "credits": 3.0,
+          "meetings": [
+            {
+              "day": "Mon",
+              "start": "09:30",
+              "end": "11:00",
+              "room": "CR-08",
+              "type": "lecture"
+            },
+            {
+              "day": "Wed",
+              "start": "09:30",
+              "end": "11:00",
+              "room": "CR-08",
+              "type": "lecture"
+            }
+          ]
+        },
+        {
+          "course": "CS-305",
+          "section": "A",
+          "title": "Computer Networks",
+          "instructor": "Mr. Bilal Ahmed",
+          "credits": 3.0,
+          "meetings": [
+            {
+              "day": "Mon",
+              "start": "11:00",
+              "end": "12:30",
+              "room": "CR-21",
+              "type": "lecture"
+            },
+            {
+              "day": "Wed",
+              "start": "11:00",
+              "end": "12:30",
+              "room": "CR-21",
+              "type": "lecture"
+            }
+          ]
+        },
+        {
+          "course": "CS-305L",
+          "section": "A",
+          "title": "Computer Networks Lab",
+          "instructor": "Mr. Usman Raza",
+          "credits": 1.0,
+          "meetings": [
+            {
+              "day": "Tue",
+              "start": "14:00",
+              "end": "17:00",
+              "room": "Lab-1",
+              "type": "lab"
+            }
+          ]
+        },
+        {
+          "course": "HU-301",
+          "section": "B",
+          "title": "Technical and Business Writing",
+          "instructor": "Ms. Mariam Tariq",
+          "credits": 3.0,
+          "meetings": [
+            {
+              "day": "Tue",
+              "start": "08:00",
+              "end": "09:30",
+              "room": "CR-02",
+              "type": "lecture"
+            },
+            {
+              "day": "Thu",
+              "start": "08:00",
+              "end": "09:30",
+              "room": "CR-02",
+              "type": "lecture"
+            }
+          ]
+        },
+        {
+          "course": "MA-301",
+          "section": "A",
+          "title": "Numerical Computing",
+          "instructor": "Dr. Kamran Ali",
+          "credits": 3.0,
+          "meetings": [
+            {
+              "day": "Mon",
+              "start": "08:00",
+              "end": "09:30",
+              "room": "CR-30",
+              "type": "lecture"
+            },
+            {
+              "day": "Wed",
+              "start": "08:00",
+              "end": "09:30",
+              "room": "CR-30",
+              "type": "lecture"
+            }
+          ]
+        },
+        {
+          "course": "SE-301",
+          "section": "B",
+          "title": "Software Engineering",
+          "instructor": "Mr. Faisal Javed",
+          "credits": 3.0,
+          "meetings": [
+            {
+              "day": "Tue",
+              "start": "12:30",
+              "end": "14:00",
+              "room": "CR-05",
+              "type": "lecture"
+            },
+            {
+              "day": "Thu",
+              "start": "12:30",
+              "end": "14:00",
+              "room": "CR-05",
+              "type": "lecture"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "score": 900.0,
+      "stats": {
+        "days": 4,
+        "gap_minutes": 270,
+        "longest_gap": 90,
+        "earliest": 480,
+        "latest": 1020,
+        "classes": 14
+      },
+      "sections": [
+        {
+          "course": "CS-301",
+          "section": "B",
+          "title": "Database Systems",
+          "instructor": "Mr. Hamza Qureshi",
+          "credits": 3.0,
+          "meetings": [
+            {
+              "day": "Tue",
+              "start": "11:00",
+              "end": "12:30",
+              "room": "CR-14",
+              "type": "lecture"
+            },
+            {
+              "day": "Thu",
+              "start": "11:00",
+              "end": "12:30",
+              "room": "CR-14",
+              "type": "lecture"
+            }
+          ]
+        },
+        {
+          "course": "CS-301L",
+          "section": "A",
+          "title": "Database Systems Lab",
+          "instructor": "Ms. Sana Iqbal",
+          "credits": 1.0,
+          "meetings": [
+            {
+              "day": "Thu",
+              "start": "14:00",
+              "end": "17:00",
+              "room": "Lab-3",
+              "type": "lab"
+            }
+          ]
+        },
+        {
+          "course": "CS-303",
+          "section": "A",
+          "title": "Operating Systems",
+          "instructor": "Dr. Imran Shah",
+          "credits": 3.0,
+          "meetings": [
+            {
+              "day": "Mon",
+              "start": "09:30",
+              "end": "11:00",
+              "room": "CR-08",
+              "type": "lecture"
+            },
+            {
+              "day": "Wed",
+              "start": "09:30",
+              "end": "11:00",
+              "room": "CR-08",
+              "type": "lecture"
+            }
+          ]
+        },
+        {
+          "course": "CS-305",
+          "section": "A",
+          "title": "Computer Networks",
+          "instructor": "Mr. Bilal Ahmed",
+          "credits": 3.0,
+          "meetings": [
+            {
+              "day": "Mon",
+              "start": "11:00",
+              "end": "12:30",
+              "room": "CR-21",
+              "type": "lecture"
+            },
+            {
+              "day": "Wed",
+              "start": "11:00",
+              "end": "12:30",
+              "room": "CR-21",
+              "type": "lecture"
+            }
+          ]
+        },
+        {
+          "course": "CS-305L",
+          "section": "B",
+          "title": "Computer Networks Lab",
+          "instructor": "Mr. Usman Raza",
+          "credits": 1.0,
+          "meetings": [
+            {
+              "day": "Wed",
+              "start": "14:00",
+              "end": "17:00",
+              "room": "Lab-1",
+              "type": "lab"
+            }
+          ]
+        },
+        {
+          "course": "HU-301",
+          "section": "B",
+          "title": "Technical and Business Writing",
+          "instructor": "Ms. Mariam Tariq",
+          "credits": 3.0,
+          "meetings": [
+            {
+              "day": "Tue",
+              "start": "08:00",
+              "end": "09:30",
+              "room": "CR-02",
+              "type": "lecture"
+            },
+            {
+              "day": "Thu",
+              "start": "08:00",
+              "end": "09:30",
+              "room": "CR-02",
+              "type": "lecture"
+            }
+          ]
+        },
+        {
+          "course": "MA-301",
+          "section": "A",
+          "title": "Numerical Computing",
+          "instructor": "Dr. Kamran Ali",
+          "credits": 3.0,
+          "meetings": [
+            {
+              "day": "Mon",
+              "start": "08:00",
+              "end": "09:30",
+              "room": "CR-30",
+              "type": "lecture"
+            },
+            {
+              "day": "Wed",
+              "start": "08:00",
+              "end": "09:30",
+              "room": "CR-30",
+              "type": "lecture"
+            }
+          ]
+        },
+        {
+          "course": "SE-301",
+          "section": "A",
+          "title": "Software Engineering",
+          "instructor": "Dr. Rabia Khan",
+          "credits": 3.0,
+          "meetings": [
+            {
+              "day": "Mon",
+              "start": "12:30",
+              "end": "14:00",
+              "room": "CR-05",
+              "type": "lecture"
+            },
+            {
+              "day": "Wed",
+              "start": "12:30",
+              "end": "14:00",
+              "room": "CR-05",
+              "type": "lecture"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
