@@ -41,7 +41,8 @@ def render_text(result: SolveResult, show: int = 3) -> str:
         return "\n".join(out)
 
     more = "+" if result.truncated else ""
-    out.append(f"Found {result.total}{more} clash-free timetables ({result.explored} sections tried). Best {min(show, len(result.timetables))}:")
+    noun = "timetable" if result.total == 1 and not more else "timetables"
+    out.append(f"Found {result.total}{more} clash-free {noun} ({result.explored} sections tried). Best {min(show, len(result.timetables))}:")
     for rank, t in enumerate(result.timetables[:show], 1):
         out.append("")
         out.append(f"#{rank}  score {t.score:g}  ({describe(t)})")
